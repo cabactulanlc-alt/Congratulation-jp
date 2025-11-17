@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background: #000;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Canvas fills screen */
+#fireworks {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Centered glowing text */
+.message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    text-shadow: 0 0 15px #ff94dd, 0 0 25px #ffa9e6;
+    animation: fadeIn 3s ease-in-out forwards;
+    opacity: 0;
+}
+
+.message h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+.message h2 {
+    font-size: 2rem;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
